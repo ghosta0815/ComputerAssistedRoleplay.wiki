@@ -21,7 +21,7 @@ The Hitvalues X determine on how likely it is to get hit. The Chance to get hit 
 
 ### WeaponsJS.json
 Each weapon has a few attributes and a list of status effects that can be applied.
-The Damage attributes can be understood by the dice interpreter
+The Damage attributes can be understood by the [dice interpreter](https://github.com/ghosta0815/ComputerAssistedRoleplay/wiki/Dice-Intepreter)
 
 ```
 {
