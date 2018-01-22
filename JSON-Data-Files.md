@@ -20,15 +20,16 @@ Each Hitzone is currently attributed to a race and contains a String-Integer of 
 The Hitvalues X determine on how likely it is to get hit. The Chance to get hit is X divided by the sum of all Hitvalues of a race.
 
 ### WeaponsJS.json
-Each weapon a few attributes and a list of status effects that can be applied
+Each weapon has a few attributes and a list of status effects that can be applied.
+The Damage attributes can be understood by the dice interpreter
 
 ```
 {
   "Hammer": {
     "Name": "Hammer",
-    "PierceDamage": 0,
-    "BashDamage": 10,
-    "CutDamage": 1,
+    "PierceDamage": 1w6+1,
+    "BashDamage": 4,
+    "CutDamage": 2w2,
     "Weight": 1000,
     "Length": 40,
     "StatusEffects": [
